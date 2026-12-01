@@ -20,6 +20,8 @@ window.CAP_IMAGES = {
     "assets/img/cap/02-2.jpg",   // 인터뷰 촬영 세트 — 조명·프롬프터
     "assets/img/cap/02-3.jpg",   // 사무실 촬영 세트
     "assets/img/cap/02-4.jpg",   // 연세더바로병원 현장 인터뷰 촬영
+    "assets/img/cap/02-5.jpg",   // 스튜디오 인터뷰 촬영 — 멀티캠
+    "assets/img/cap/02-6.jpg",   // 스튜디오 광고 촬영 현장
   ],
   "03": [   // Thumbnail & Design (디자인)
     "assets/img/cap/03-1.jpg",   // 프랫폴 합방 썸네일
