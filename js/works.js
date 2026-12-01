@@ -10,6 +10,48 @@
 
 window.WORKS = [
   {
+    title: "고1 때 처음 간 체육관에서 ONE 챔피언십까지 — 조경재 선수 인터뷰",
+    category: "Interview",
+    year: "2026",
+    role: "Edit / Design",
+    url: "https://www.youtube.com/watch?v=dZvo0usqOMg"
+  },
+  {
+    title: "제4회 성동구청장기 무에타이대회 노재길 전무이사 인터뷰",
+    category: "Interview",
+    year: "2026",
+    role: "Edit / Design",
+    url: "https://www.youtube.com/watch?v=yuz5Y96OZB0"
+  },
+  {
+    title: "SD CUP 55KG 타이틀전 우승자 김수진 선수·조경재 코치 인터뷰",
+    category: "Interview",
+    year: "2026",
+    role: "Edit / Design",
+    url: "https://www.youtube.com/watch?v=VYxd8zKSBi8"
+  },
+  {
+    title: "제4회 성동구청장기 무에타이대회 스케치 영상",
+    category: "Event Sketch",
+    year: "2026",
+    role: "Edit / Design",
+    url: "https://www.youtube.com/watch?v=KUKeh0dfPtI"
+  },
+  {
+    title: "방콕에서 만난 17살 소년, 파리 패럴림픽 2관왕이 되다 — 이우찬 부회장",
+    category: "Interview",
+    year: "2026",
+    role: "Edit / Design",
+    url: "https://www.youtube.com/watch?v=C-UGBrkXvkc"
+  },
+  {
+    title: "심승보 연세더바로병원 대표원장 인터뷰",
+    category: "Interview",
+    year: "2026",
+    role: "Edit / Design",
+    url: "https://www.youtube.com/watch?v=XQSDnILtYVM"
+  },
+  {
     title: "박영목 연세더바로병원 대표원장 인터뷰",
     category: "Interview",
     year: "2026",
