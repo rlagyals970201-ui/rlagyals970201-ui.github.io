@@ -17,11 +17,25 @@ window.WORKS = [
     url: "https://www.youtube.com/watch?v=dZvo0usqOMg"
   },
   {
+    title: "이혼 양육비, 산정기준표대로 나올까? 월급 500만 원 실제 사례",
+    category: "YouTube Content",
+    year: "2026",
+    role: "Edit / Design",
+    url: "https://www.youtube.com/watch?v=blPbQdSvenQ"
+  },
+  {
     title: "제4회 성동구청장기 무에타이대회 노재길 전무이사 인터뷰",
     category: "Interview",
     year: "2026",
     role: "Edit / Design",
     url: "https://www.youtube.com/watch?v=yuz5Y96OZB0"
+  },
+  {
+    title: "사업이 망했는데 사기죄로 징역 3년? 변호사가 맡은 실제 사건",
+    category: "YouTube Content",
+    year: "2026",
+    role: "Edit / Design",
+    url: "https://www.youtube.com/watch?v=INs4s_kAPEk"
   },
   {
     title: "SD CUP 55KG 타이틀전 우승자 김수진 선수·조경재 코치 인터뷰",
@@ -36,6 +50,13 @@ window.WORKS = [
     year: "2026",
     role: "Edit / Design",
     url: "https://www.youtube.com/watch?v=KUKeh0dfPtI"
+  },
+  {
+    title: "“그냥 장난이었어요” 친구 사진으로 딥페이크 만든 아이들 처벌과 대처법",
+    category: "YouTube Content",
+    year: "2026",
+    role: "Edit / Design",
+    url: "https://www.youtube.com/watch?v=WIGYKP1fPT4"
   },
   {
     title: "방콕에서 만난 17살 소년, 파리 패럴림픽 2관왕이 되다 — 이우찬 부회장",
