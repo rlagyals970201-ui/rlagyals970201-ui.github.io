@@ -30,6 +30,8 @@ window.CAP_IMAGES = {
     "assets/img/cap/03-4.jpg",   // 법률사무소 다연 명함
     "assets/img/cap/03-5.jpg",   // 미디어데일리 카드뉴스
     "assets/img/cap/03-6.jpg",   // 조경재 선수 인터뷰 썸네일
+    "assets/img/cap/03-7.jpg",   // 포토샵 — 조경재 선수 썸네일 작업 화면
+    "assets/img/cap/03-8.jpg",   // 일러스트레이터 — CL SKIN LAB 명함 시안
   ],
   "04": [   // Marketing & Channel (마케팅·채널 운영)
     "assets/img/cap/04-1.jpg",   // 네이버 검색광고 캠페인 관리
